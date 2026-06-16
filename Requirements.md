@@ -1,0 +1,8 @@
+### **Requirements:**
+
+groq
+
+pydantic
+
+tenacity
+
